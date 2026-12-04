@@ -19,6 +19,22 @@ async function getAllPosts() {
 
     data.map((post) => {
         
+        const div = document.createElement("div");
+        const title = document.createElement("h1");
+        const body = document.createElement("p");
+        const link = document.createElement("a");
+
+        title.innerText = post.title;
+        body.innerText = post.body;
+        link.innerText = "Ler";
+        link.setAttribute("href", `/post.html?id=${post.id}`);
+
+        div.appendChild(title);
+        div.appendChild(body);
+        div.appendChild(link);
+
+        postsContainer.appendChild(div)
+
     })
 }
 
