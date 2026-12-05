@@ -3,6 +3,10 @@ const url = "https://jsonplaceholder.typicode.com/posts";
 const loadingElement = document.querySelector("p#loading");
 const postsContainer = document.querySelector("div#posts-container");
 
+//Get id from URL
+
+const urlSearchParams = new URLSearchParams(window.location.search)
+
 //Get All Posts
 
 async function getAllPosts() {
@@ -27,7 +31,7 @@ async function getAllPosts() {
         title.innerText = post.title;
         body.innerText = post.body;
         link.innerText = "Ler";
-        link.setAttribute("href", `/post.html?id=${post.id}`);
+        link.setAttribute("href", `post.html?id=${post.id}`);// essa / no /post.html que esta dando esse erro
 
         div.appendChild(title);
         div.appendChild(body);
