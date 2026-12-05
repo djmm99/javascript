@@ -23,6 +23,8 @@ let amigo = {
 amigo.engordar(2);
 console.log(`${amigo.nome} pesa ${amigo.peso}kg.`);
 
+
+
 //Exemplo  - 6 linhasCaderno pag.
 /* 
 1. O que é lógica de programação na prática?
