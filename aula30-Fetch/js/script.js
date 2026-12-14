@@ -1,3 +1,8 @@
+
+//============================================================*/
+
+//=============================================================/
+
 const url = "https://jsonplaceholder.typicode.com/posts";
 
 const loadingElement = document.querySelector("p#loading");
@@ -6,6 +11,10 @@ const postsContainer = document.querySelector("div#posts-container");
 //Get id from URL
 
 const urlSearchParams = new URLSearchParams(window.location.search)
+const postId = urlSearchParams.get('id');
+
+const postPage = document.querySelector("#post-container");
+const commentsContainer = document.querySelector("#comments-container");
 
 //Get All Posts
 
@@ -42,74 +51,10 @@ async function getAllPosts() {
     })
 }
 
-getAllPosts()
+if (!postId) {
+    getAllPosts();
+} else {
+    console.log(postId);
+    
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-//============================================================*/
-
-//=============================================================/
